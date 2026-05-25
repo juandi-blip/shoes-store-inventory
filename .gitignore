@@ -1,0 +1,9 @@
+target/
+*.class
+*.war
+*.ear
+nb-configuration.xml
+.idea/
+*.iml
+*.log
+.DS_Store
